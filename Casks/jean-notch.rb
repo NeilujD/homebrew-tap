@@ -1,8 +1,8 @@
 # Source: packaging/jean-notch.rb in NeilujD/jean-notch. Edit it there, not in the tap:
 # each release fills in version and sha256 and pushes it to NeilujD/homebrew-tap.
 cask "jean-notch" do
-  version "1.3.0"
-  sha256 "adfb44e2cef523d3d7cfa1175d302cf871a0ebf8dabf96cf93ce91baea176c6d"
+  version "1.4.0"
+  sha256 "d2b1d7c7776ef92b80c39ca3524bec87f229dafaf37126a4a18a6a37e5844294"
 
   url "https://github.com/NeilujD/jean-notch/releases/download/v#{version}/JeanNotch-v#{version}.zip"
   name "JeanNotch"
